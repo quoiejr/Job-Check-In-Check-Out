@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Job Check-In & Check-Out System</title>
+    <link rel="stylesheet" href="stylesheet.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Job Check-in/Check-out</h1>
+
+      <div class="employee-details">
+        <label for="employeeName">Employee Name:</label>
+        <input type="text" id="employeeName" placeholder="Enter your name" />
+      </div>
+
+      <div class="time-actions">
+        <button id="checkInBtn" onclick="checkIn()">Check In</button>
+        <button id="checkOutBtn" onclick="checkOut()" disabled>
+          Check Out
+        </button>
+      </div>
+
+      <div class="time-display">
+        <p id="totalTime">Total Time Worked: 0 hours 0 minutes</p>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
